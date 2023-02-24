@@ -52,6 +52,8 @@ We mostly followed the OpenHMI guide but preferred to manufacture some of the pa
 ## Manufacturing of structural parts
 The [assembly folder](https://github.com/sarahgillet/blossom-public/tree/master/assembly/assembly_after_openhmi) has all necessary files for manufacturing the structural parts of the robot. If you prefer to 3D print all parts, we refer to the OpenHMI guide. If you prefer to lasercut all parts, we advise following the original Cornell Blossom build guide. We mixed laser cutting, and 3D printing, whereas the laser cut files, were extracted from the 3D printing files. Decisions for laser cutting vs. 3D printing were made based on the look and fit of the parts. 
 
+_**We highly recommend printing using "Fine" settings for the 3D printer to allow for high-quality parts.**_
+
 
 |       | Structure                     | Lasercut vs 3D   | Number per robot | 6mm plywood | 3mm plywood | 1.5mm - 2mm acrylic |
 |-------|-------------------------------|------------------|------------------|-------------|-------------|---------------------|
