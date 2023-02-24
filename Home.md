@@ -9,6 +9,8 @@ We mostly followed the OpenHMI guide but preferred to manufacture some of the pa
 # Building Blossom
 ## Bill of materials
 
+Note that these are just example shops that suited our build. Other shops throughout Europe can deliver these parts as well.
+
 | **Structural**                                                                                        |                                                                                 |                        |                                                                                                                              |
 |-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|------------------------|------------------------------------------------------------------------------------------------------------------------------|
 | **Part**                                                                                              | **Location**                                                                    | **Quantity per Robot** | **Source**                                                                                                                   |
